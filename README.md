@@ -34,7 +34,7 @@ A simple C++ program that calculates semester GPA and overall CGPA based on cour
 1. Clone this repository.
 2. Compile the source file:
 
-   `g++ -std=c++11 main.cpp -o cgpa`
+   `g++ -std=c++11 source.cpp -o cgpa`
 
 3. Run the program:
 
